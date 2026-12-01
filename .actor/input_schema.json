@@ -1,0 +1,29 @@
+{
+  "title": "Global Remote Tech Jobs Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "searchQuery": {
+      "title": "Keyword / Role Filter",
+      "type": "string",
+      "description": "Optional keyword to filter job titles, tags, or descriptions (e.g. 'python', 'data', 'ai', 'backend'). Leave empty for all latest remote tech jobs.",
+      "editor": "textfield",
+      "default": ""
+    },
+    "category": {
+      "title": "Remotive Category",
+      "type": "string",
+      "description": "Job category for Remotive API (e.g. 'software-dev', 'data', 'devops', 'ai-ml'). Leave empty for all tech categories.",
+      "editor": "textfield",
+      "default": "software-dev"
+    },
+    "maxItems": {
+      "title": "Maximum Jobs",
+      "type": "integer",
+      "description": "Maximum total jobs to return.",
+      "default": 100,
+      "minimum": 1,
+      "maximum": 500
+    }
+  }
+}

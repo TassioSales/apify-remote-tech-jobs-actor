@@ -1,0 +1,36 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Remote Tech Jobs Overview",
+      "transformation": {
+        "fields": [
+          "source",
+          "title",
+          "company",
+          "category",
+          "location",
+          "salary",
+          "job_type",
+          "published_at",
+          "apply_url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "source": { "label": "Source", "format": "text" },
+          "title": { "label": "Job Title", "format": "text" },
+          "company": { "label": "Company", "format": "text" },
+          "category": { "label": "Category", "format": "text" },
+          "location": { "label": "Location", "format": "text" },
+          "salary": { "label": "Salary", "format": "text" },
+          "job_type": { "label": "Type", "format": "text" },
+          "published_at": { "label": "Published", "format": "date" },
+          "apply_url": { "label": "Apply Link", "format": "link" }
+        }
+      }
+    }
+  }
+}
